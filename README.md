@@ -7,6 +7,7 @@
 [![Hanzi Writer](https://img.shields.io/badge/Stroke%20Animation-Hanzi%20Writer-2E7D32)](https://hanziwriter.org/)
 [![License: Showcase Only](https://img.shields.io/badge/License-Showcase%20Only-lightgrey)](#acknowledgements--copyright)
 
+**[▶ 点击在线体验 / Live Demo](https://moyun-hsk.netlify.app/)**
 ---
 
 ## Project Overview / 项目概览
@@ -17,8 +18,7 @@
 
 本项目为 **某高校国际交流合作项目** 的交付成果。
 
-The whole experience runs from a single `index.html` — no build step, no server, no framework install. Double-click and play.
-
+The whole experience runs from a single `index.html` — no build step, no server, no framework install.Runs in browser with zero backend dependency
 ---
 
 ## Project Status / 项目状态
